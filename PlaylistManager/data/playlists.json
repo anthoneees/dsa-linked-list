@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "name": "Favorites",
+    "songs": [
+      {
+        "id": "101",
+        "title": "grenade",
+        "artist": "brunomars"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Extras",
+    "songs": []
+  }
+]
